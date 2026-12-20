@@ -1,0 +1,30 @@
+{
+    "name": "rivan/pizza-app",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "Rivan\\PizzaApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Rivanlog",
+            "email": "logrivan@gmail.com"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../pizza-factory-lib"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "rivan/pizza-factory-lib": "@dev"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^4.0",
+        "phpstan/phpstan": "^2.4"
+    }
+}
