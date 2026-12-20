@@ -8,7 +8,7 @@ use Rivan\PizzaFactoryLib\Pizza;
 use Rivan\PizzaFactoryLib\PizzaStore;
 use InvalidArgumentException;
 
-final class LocalPizzaStore extends pizzastore
+final class LocalPizzaStore extends PizzaStore
 {
     protected function createPizza(string $type): Pizza
     {

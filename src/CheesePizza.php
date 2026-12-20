@@ -8,7 +8,7 @@ use Rivan\PizzaFactoryLib\Pizza;
 use Rivan\PizzaFactoryLib\PizzaStore;
 
 
-final class CheesePizza extends pizza
+final class CheesePizza extends Pizza
 {
     public function __construct()
     {

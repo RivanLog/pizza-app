@@ -7,7 +7,7 @@ namespace Rivan\PizzaApp;
 use Rivan\PizzaFactoryLib\Pizza;
 use Rivan\PizzaFactoryLib\PizzaStore;
 
-final class PepperoniPizza extends pizza
+final class PepperoniPizza extends Pizza
 {
     public function __construct()
     {
